@@ -1,0 +1,1 @@
+Upload the HTML files to the root of the existing publishing source. Do not replace index.html or CNAME. GitHub Pages automatically uses 404.html for missing paths. Other files are standalone templates only; they do not intercept HTTP errors or set status codes.
